@@ -1,0 +1,21 @@
+openalex_id,doi,title,year,authors
+https://openalex.org/W2025693723,https://doi.org/10.1139/x02-068,Fire growth using minimum travel time methods,2002,Mark A. Finney
+https://openalex.org/W1987421425,https://doi.org/10.1071/wf00019,The mathematical modelling and computer simulation of wildland fire perimeter growth over a 3-dimensional surface,2000,Gwynfor D. Richards
+https://openalex.org/W2162886934,https://doi.org/10.1139/x00-032,Prediction of diurnal change in 10-h fuel stick moisture content,2000,Ralph M. Nelson
+https://openalex.org/W1531419578,https://doi.org/10.2737/rmrs-rp-4,FARSITE: Fire Area Simulator-model development and evaluation,1998,Mark A. Finney
+https://openalex.org/W2000160188,https://doi.org/10.1190/1.1444104,Minimum traveltime calculation in 3-D graph theory,1996,Ningya Cheng; Leigh S. House
+https://openalex.org/W2172085765,https://doi.org/10.1177/003754979606700402,A real-time computer application for the prediction of fire spread across the Australian landscape,1996,J.R. Coleman; Andrew L. Sullivan
+https://openalex.org/W1973587845,https://doi.org/10.1071/wf9950063,A General Mathematical Framework for Modeling Two-Dimensional Wildland Fire Spread,1995,GD Richards
+https://openalex.org/W2037462202,https://doi.org/10.1071/wf9950073,A Computer Algorithm for Simulating the Spread of Wildland Fire Perimeters for Heterogeneous Fuel and Meteorological Conditions,1995,GD Richards; RW Bryce
+https://openalex.org/W2106306857,https://doi.org/10.1190/1.1443499,Traveltime and amplitude estimation using wavefront construction,1993,Vetle Vinje; Einar Iversen; Håvar Gjøystdal
+https://openalex.org/W2101161584,https://doi.org/10.1071/wf9930073,A Fire Perimeter Expansion Algorithm-Based on Huygens Wavelet Propagation,1993,I.K. Knight; J Coleman
+https://openalex.org/W2064088955,https://doi.org/10.1071/wf9920047,Improved Fire Growth Modeling,1992,George L. Ball; David Phillip Guertin
+https://openalex.org/W1974116881,https://doi.org/10.1190/1.1442958,Shortest path calculation of seismic rays,1991,Tijmen Jan Moser
+https://openalex.org/W1555798574,https://doi.org/10.2737/int-rp-438,Predicting behavior and size of crown fires in the northern Rocky Mountains,1991,Richard C. Rothermel
+https://openalex.org/W2051716701,https://doi.org/10.1002/nme.1620300606,An elliptical growth model of forest fire fronts and its numerical solution,1990,Gwynfor D. Richards
+https://openalex.org/W1998915301,https://doi.org/10.1016/0304-3800(83)90029-7,Shapes of simulated fires in discrete fuels,1983,David Geoffrey Green
+https://openalex.org/W1501580419,https://doi.org/10.2737/int-gtr-143,How to predict the spread and intensity of forest and range fires,1983,Richard C. Rothermel
+https://openalex.org/W2164669728,https://doi.org/10.1017/s0334270000000394,Modelling the spread of grass fires,1982,D. H. Anderson; Edward Arthur Catchpole; Neville J. de Mestre; T. Parkes
+https://openalex.org/W37217007,https://doi.org/10.2737/int-rp-115,A mathematical model for predicting fire spread in wildland fuels,1972,Richard C. Rothermel
+https://openalex.org/W3016271152,https://doi.org/10.1093/forestscience/17.2.163,A Model a Small Forest Fire ... to Simulate Burned and Burning Areas for Use in a Detection Model,1971,Peter Kourtz; William G. O'Regan
+https://openalex.org/W1991268342,https://doi.org/10.5558/tfc45103-2,A Simple Fire-Growth Model,1969,C. E. Van Wagner
